@@ -14,6 +14,9 @@ Developer and technical documentation for iDroid.
 - [GPU engineering notes](gpu/README.md) — deep-dive investigations and Vulkan driver
   workarounds (for GPU architecture, build, tests, and benchmarks, see
   [gpu/README.md](../gpu/README.md)).
+- [Running iDroid from a Windows PC](windows.md) — Windows as the display for macOS
+  Desktop-on-a-computer, WSL2 on arm64 Windows as a Docker host, and why x86-64 PCs
+  have no host path.
 
 ## Top-level project files
 
